@@ -68,7 +68,7 @@ test("home, coloring, zoom, pan, undo, pen, and palm rejection", async ({ page }
   await page.goto("./");
   await expect(page.locator("h1")).toHaveText("WingsCrew Color Adventures");
   await expect(page.getByText("Sunny Dragon")).toBeVisible();
-  await expect(page.locator("footer")).toContainText("© 2026 WingsCrew");
+  await expect(page.locator("footer")).toContainText("© 2027 WingsCrew");
   await page.waitForFunction(() => {
     const img = document.querySelector("header.top img");
     return img && img.complete && img.naturalWidth > 0;
@@ -411,12 +411,12 @@ test("studio links name WingsCrew, open the studio site, and ask a grown-up in k
 
   const sw = await page.request.get("./sw.js");
   const swText = await sw.text();
-  expect(swText).toContain('const CACHE = "wcca-v7"');
+  expect(swText).toContain('const CACHE = "wcca-v8"');
   expect(swText).toContain("./icons/logo.png");
 
   await page.goto("./");
   await expect(page.locator("h1")).toHaveText("WingsCrew Color Adventures");
-  await expect(page.locator("footer p").first()).toHaveText("© 2026 WingsCrew. All rights reserved.");
+  await expect(page.locator("footer p").first()).toHaveText("© 2027 WingsCrew. All rights reserved.");
 
   const credit = page.getByRole("link", { name: "by WingsCrew" });
   const more = page.getByRole("link", { name: "More from WingsCrew" });

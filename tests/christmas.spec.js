@@ -48,9 +48,9 @@ test("christmas line art is little-kid coloring and the shelf leads with it", as
   test.skip(testInfo.project.name !== "tablet-chromium", "christmas walkthrough runs once");
 
   await page.goto("./");
-  await expect(page.locator("footer p").first()).toHaveText("© 2026 WingsCrew. All rights reserved.");
+  await expect(page.locator("footer p").first()).toHaveText("© 2027 WingsCrew. All rights reserved.");
   const sw = await page.request.get("./sw.js");
-  expect(await sw.text()).toContain('const CACHE = "wcca-v7"');
+  expect(await sw.text()).toContain('const CACHE = "wcca-v8"');
 
   await unlockAll(page);
   await page.goto("./");

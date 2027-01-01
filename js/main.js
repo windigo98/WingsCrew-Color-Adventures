@@ -351,7 +351,7 @@ function renderSettings(root) {
       <p>Unlock codes are checked offline. That only stops casual copying.</p>
       ${studioLink("More from WingsCrew", "button more-from")}
       <p><a href="mailto:dovewingsbusiness@gmail.com">Feedback</a> · <a href="https://cash.app/$windigo98" rel="noopener noreferrer" target="_blank">Tip on Cash App</a> · <a href="#/how">How buying works</a></p>
-      <p class="fine">© 2026 ${studioLink()}. All rights reserved.</p>
+      <p class="fine">© 2027 ${studioLink()}. All rights reserved.</p>
     </section>`;
   root.querySelectorAll("[data-set]").forEach((input) => {
     input.addEventListener("change", () => {
