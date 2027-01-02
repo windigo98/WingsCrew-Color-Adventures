@@ -116,7 +116,7 @@ test("home hint, backup gate, magnifier, and easier seeing", async ({ page }, te
   await page.goto("./");
   await expect.poll(() => page.evaluate(() => window.__persistCalls || 0)).toBeGreaterThan(0);
   await expect(page.getByRole("heading", { name: "Add WingsCrew Colors to your Home Screen" })).toBeVisible();
-  await expect(page.locator("footer")).toContainText("© 2026 WingsCrew. All rights reserved.");
+  await expect(page.locator("footer")).toContainText("© 2027 WingsCrew. All rights reserved.");
   await page.getByRole("button", { name: "Not now" }).click();
   await expect(page.locator("#ios-home-hint")).toHaveCount(0);
   await page.reload();

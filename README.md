@@ -170,7 +170,7 @@ npm test
 
 The header uses the official WingsCrew feather (`icons/logo.png`, transparent). Home-screen and favicon files are the official rasters from [windigo98/WingsCrew `assets/brand`](https://github.com/windigo98/WingsCrew/tree/main/assets/brand). `node tools/make-icons.mjs` only builds `icons/icon-maskable.png`, with the feather inside the maskable safe circle on the same dark ground as `icon-512.png`.
 
-© 2026 WingsCrew. All rights reserved. See `LICENSE`.
+© 2027 WingsCrew. All rights reserved. See `LICENSE`.
 
 Feedback: [dovewingsbusiness@gmail.com](mailto:dovewingsbusiness@gmail.com)
 

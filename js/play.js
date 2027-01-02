@@ -305,7 +305,7 @@ async function printPage() {
   const url = canvas.toDataURL("image/png");
   const frame = document.createElement("div");
   frame.id = "print-root";
-  frame.innerHTML = `<img alt="${escapeHtml(pictureMeta.title)}" src="${url}"><p class="print-caption">${escapeHtml(pictureMeta.title)} · © 2026 ${studioLink()}</p>`;
+  frame.innerHTML = `<img alt="${escapeHtml(pictureMeta.title)}" src="${url}"><p class="print-caption">${escapeHtml(pictureMeta.title)} · © 2027 ${studioLink()}</p>`;
   document.body.appendChild(frame);
   document.body.classList.add("printing");
   window.print();

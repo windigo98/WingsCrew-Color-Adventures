@@ -39,7 +39,7 @@ test("quill scrolls stay paid, then color with the hand-inked lines", async ({ p
   test.skip(testInfo.project.name !== "tablet-chromium", "quill walkthrough runs once");
 
   await page.goto("./");
-  await expect(page.locator("footer p").first()).toHaveText("© 2026 WingsCrew. All rights reserved.");
+  await expect(page.locator("footer p").first()).toHaveText("© 2027 WingsCrew. All rights reserved.");
   await expect(page.getByRole("heading", { name: "Quill Scrolls" })).toBeVisible();
   await expect(page.locator("a.pic-card.locked", { hasText: "Dragon and Phoenix" })).toBeVisible();
   await expect(page.locator("a.pic-card", { hasText: "Sunny Dragon" })).not.toHaveClass(/locked/);
